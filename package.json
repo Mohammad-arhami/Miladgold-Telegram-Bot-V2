@@ -1,0 +1,26 @@
+{
+  "name": "miladgold-telegram-bot-v2",
+  "version": "1.0.0",
+  "description": "Milad Gold Telegram Bot - V2",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "migrate": "node src/database/migrate.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "telegram",
+    "bot",
+    "miladgold"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "better-sqlite3": "^13.2.0",
+    "dotenv": "^18.0.10",
+    "socks-proxy-agent": "^10.1.0",
+    "telegraf": "^4.16.3"
+  }
+}

@@ -1,0 +1,29 @@
+
+node_modules/
+.env
+.env.*
+!.env.example
+
+database/*.db
+database/*.sqlite
+database/*.sqlite3
+
+logs/
+backups/
+
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+
+
+
+@'
+
+# SQLite runtime files
+database/*.sqlite
+database/*.sqlite-*
+database/*.db
+database/*.db-*
+'@ | Add-Content -Encoding utf8 .gitignore
